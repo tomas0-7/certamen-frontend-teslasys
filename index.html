@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeslaSys Chile - Soporte</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-moderno">
+        <div class="header-izquierdo">
+            <div class="brand-mark">
+                <i class="bi bi-shield-check" style="font-size: 1.4rem;"></i>
+            </div>
+            <div class="titulos">
+                <h1>TeslaSys Chile</h1>
+            </div>
+        </div>
+
+        <div class="header-centro">
+            <h2>Sistema de Registro de Solicitudes de Soporte</h2>
+        </div>
+
+        <div class="header-derecho">
+            <span class="badge-soporte"><i class="bi bi-headset"></i> Soporte TI</span>
+            <button id="btnDarkMode" class="btn-dark-mode" title="Cambiar Tema">
+                <i class="bi bi-moon-stars-fill"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="panel-formulario card-acento">
+            <h3><i class="bi bi-file-earmark-plus"></i> Nueva Solicitud de Soporte</h3>
+            
+            <form id="formSoporte">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="nombre">Nombre del colaborador</label>
+                        <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" placeholder="Ej: usuario@teslasys.cl">
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="area">Área de trabajo</label>
+                        <input type="text" id="area" placeholder="Ej: Finanzas, RRHH">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="tipo">Tipo de solicitud</label>
+                        <select id="tipo">
+                            <option value="">Seleccione...</option>
+                            <option value="Hardware">Hardware</option>
+                            <option value="Software">Software</option>
+                            <option value="Redes">Redes</option>
+                            <option value="Seguridad">Seguridad</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group full-width">
+                    <label for="descripcion">Descripción detallada del problema</label>
+                    <textarea id="descripcion" rows="3" placeholder="Describe el inconveniente de forma clara..."></textarea>
+                </div>
+
+                <div class="botones">
+                    <button type="button" id="btnRegistrar" class="btn-primario"><i class="bi bi-floppy"></i> Registrar Solicitud</button>
+                    <button type="button" id="btnLimpiar" class="btn-secundario"><i class="bi bi-arrow-counterclockwise"></i> Limpiar Formulario</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="panel-tabla card-acento">
+            <div class="tabla-header">
+                <h3><i class="bi bi-table"></i> Solicitudes Registradas</h3>
+            </div>
+            
+            <div class="table-responsive">
+                <table id="tablaRegistros">
+                    <thead>
+                        <tr>
+                            <th>N°</th>
+                            <th>Colaborador</th>
+                            <th>Área</th>
+                            <th>Tipo de Solicitud</th>
+                            <th>Descripción</th>
+                            <th>Acción</th> 
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpoTabla">
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="contador-badge" style="margin-top: 20px; display: inline-block;">
+                <i class="bi bi-info-circle-fill" style="color: #0369a1; margin-right: 5px;"></i> Total de solicitudes registradas: <span id="totalSolicitudes">0</span>
+            </div>
+        </section>
+
+        <div id="modalMensaje" class="modal-overlay">
+            <div class="modal-contenido" id="modalCuerpo">
+                <i id="modalIcono" class="bi"></i>
+                <p id="modalTexto">Aquí va el mensaje</p>
+                <button type="button" id="btnCerrarModal" class="btn-secundario">Aceptar</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-simple">
+        <p>TeslaSys Chile - Área de Soporte TI &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

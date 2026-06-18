@@ -1,0 +1,8 @@
+Herramienta utilizada
+    copilot
+Prompt utilizado 
+    1.Ayudame a mejorar el diseño de mi HTML con CSS. Quiero que se vea mucho mas profesional, moderno y con colores corporativos.
+    2.agregar un botón funcional de modo oscuro a mi página web.
+Resultado aplicado
+    1.Se aplicaron estilos CSS para cambiar los colores, margenes y bordes, logrando que el formulario parezca un panel de administracion moderno.
+    2.Se agrego un boton que, mediante un evento click en JavaScript, cambia las clases del body en el HTML, activando colores oscuros definidos en el archivo CSS.
